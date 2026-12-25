@@ -22,23 +22,26 @@
 
     <link rel="icon" type="image/png" href="assets/img/favicon.png">
     <link rel="stylesheet" href="styles.css">
+    <script>document.documentElement.classList.add('js')</script>
 </head>
 
 <body>
+    <a class="skip-link" href="#contenido">Ir al contenido</a>
 
     <!-- ============ NAVBAR ============ -->
-    <nav class="navbar" id="navbar">
+    <nav class="navbar" id="navbar" aria-label="Principal">
         <div class="container nav-container">
             <a href="index.html" class="logo"><img src="assets/img/logo-icon.png" alt="OSUCMA" class="logo-img"></a>
 
-            <div class="menu-toggle" id="menuToggle" aria-label="Abrir menú">
+            <button type="button" class="menu-toggle" id="menuToggle" aria-label="Abrir menú"
+                aria-expanded="false" aria-controls="navMenu">
                 <span class="bar"></span>
                 <span class="bar"></span>
                 <span class="bar"></span>
-            </div>
+            </button>
 
             <ul class="nav-menu" id="navMenu">
-                <li><a href="index.html" class="nav-link active">Inicio</a></li>
+                <li><a href="index.html" class="nav-link active" aria-current="page">Inicio</a></li>
                 <li><a href="quienes-somos.html" class="nav-link">Quiénes Somos</a></li>
                 <li><a href="multimedia.html" class="nav-link">Multimedia</a></li>
                 <li><a href="mision.html" class="nav-link">Misión</a></li>
@@ -48,6 +51,8 @@
             </ul>
         </div>
     </nav>
+
+    <main id="contenido" tabindex="-1">
 
     <!-- ============ HERO ============ -->
     <header class="hero">
@@ -65,7 +70,7 @@
                     <a href="donar.html" class="btn btn-primary btn-lg">
                         <i class="fas fa-heart"></i> Quiero Donar
                     </a>
-                    <a href="quienes-somos.html" class="btn btn-outline btn-lg">Conócenos</a>
+                    <a href="quienes-somos.html" class="btn btn-outline btn-lg">Conocenos</a>
                 </div>
             </div>
         </div>
@@ -164,14 +169,16 @@
         <div class="container">
             <div class="event-banner reveal">
                 <div>
-                    <h3>Desfile Rosa 2026</h3>
-                    <p>Sábado 3 de octubre, 17:30 hs, en el Centro Provincial de Convenciones de Paraná. Enterate
-                        cómo conseguir tu entrada y todos los detalles.</p>
+                    <h2>Desfile de Mujeres Rosa 2026</h2>
+                    <p>La tercera edición se realizó el 3 de octubre en Paraná y reunió a 830 asistentes, según el
+                        registro interno de la organización.</p>
                 </div>
-                <a href="desfile-rosa-2026.html" class="btn btn-gold btn-lg">Ver el evento</a>
+                <a href="desfile-rosa-2026.html" class="btn btn-gold btn-lg">Ver la reseña</a>
             </div>
         </div>
     </section>
+
+    </main>
 
     <!-- ============ FOOTER ============ -->
     <footer>
@@ -190,7 +197,7 @@
             </div>
             <div class="footer-bottom">
                 <p>&copy; 2026 OSUCMA. Todos los derechos reservados.</p>
-                <p>Diseñado por <a href="#">Gabriel</a>.</p>
+                <p>Diseñado por Gabriel.</p>
             </div>
         </div>
     </footer>

@@ -16,24 +16,27 @@
 
     <link rel="icon" type="image/png" href="assets/img/favicon.png">
     <link rel="stylesheet" href="styles.css">
+    <script>document.documentElement.classList.add('js')</script>
 </head>
 
 <body>
+    <a class="skip-link" href="#contenido">Ir al contenido</a>
 
     <!-- ============ NAVBAR ============ -->
-    <nav class="navbar" id="navbar">
+    <nav class="navbar" id="navbar" aria-label="Principal">
         <div class="container nav-container">
             <a href="index.html" class="logo"><img src="assets/img/logo-icon.png" alt="OSUCMA" class="logo-img"></a>
 
-            <div class="menu-toggle" id="menuToggle" aria-label="Abrir menú">
+            <button type="button" class="menu-toggle" id="menuToggle" aria-label="Abrir menú"
+                aria-expanded="false" aria-controls="navMenu">
                 <span class="bar"></span>
                 <span class="bar"></span>
                 <span class="bar"></span>
-            </div>
+            </button>
 
             <ul class="nav-menu" id="navMenu">
                 <li><a href="index.html" class="nav-link">Inicio</a></li>
-                <li><a href="quienes-somos.html" class="nav-link active">Quiénes Somos</a></li>
+                <li><a href="quienes-somos.html" class="nav-link active" aria-current="page">Quiénes Somos</a></li>
                 <li><a href="multimedia.html" class="nav-link">Multimedia</a></li>
                 <li><a href="mision.html" class="nav-link">Misión</a></li>
                 <li><a href="desfile-rosa-2026.html" class="nav-link">Desfile Rosa 2026</a></li>
@@ -42,6 +45,8 @@
             </ul>
         </div>
     </nav>
+
+    <main id="contenido" tabindex="-1">
 
     <!-- ============ PAGE HERO ============ -->
     <header class="page-hero ph-equipo">
@@ -70,37 +75,37 @@
                     <div class="about-signature">"Nadie debería transitar esto sin una mano que la sostenga."</div>
                 </div>
 
-                <div class="carousel reveal reveal-delay-1">
+                <div class="carousel reveal reveal-delay-1" role="group" aria-label="Equipo de OSUCMA">
                     <div class="carousel-viewport">
                         <div class="carousel-track" id="foundersTrack">
                             <div class="carousel-slide">
-                                <div class="founder-photo"><img src="assets/img/vale.jpg" alt="Valeria Lopez"
+                                <div class="founder-photo"><img src="assets/img/vale.jpg" alt="Valeria López"
                                         loading="lazy"></div>
-                                <h3>Valeria Lopez</h3>
+                                <h2>Valeria López</h2>
                                 <p>Fundadora · Coordinadora RAWSON IMÁGENES · Coach Ontológico Profesional</p>
                             </div>
                             <div class="carousel-slide">
                                 <div class="founder-photo"><img src="assets/img/marti.jpg" alt="Martina Schaab"
                                         loading="lazy"></div>
-                                <h3>Martina Schaab</h3>
+                                <h2>Martina Schaab</h2>
                                 <p>Técnica Radióloga de RAWSON IMÁGENES</p>
                             </div>
                             <div class="carousel-slide">
                                 <div class="founder-photo"><img src="assets/img/flor.jpg" alt="Florencia Pecorari"
                                         loading="lazy"></div>
-                                <h3>Florencia Pecorari</h3>
+                                <h2>Florencia Pecorari</h2>
                                 <p>Lic. en Nutrición</p>
                             </div>
                             <div class="carousel-slide">
                                 <div class="founder-photo"><img src="assets/img/lore.jpg" alt="Lorena Poyanar"
                                         loading="lazy"></div>
-                                <h3>Lorena Poyanar</h3>
+                                <h2>Lorena Poyanar</h2>
                                 <p>Oncoestética y Autoimagen</p>
                             </div>
                             <div class="carousel-slide">
                                 <div class="founder-photo"><img src="assets/img/delfi.jpg" alt="Delfina Emeri"
                                         loading="lazy"></div>
-                                <h3>Delfina Emeri</h3>
+                                <h2>Delfina Emeri</h2>
                                 <p>Lic. en Psicología</p>
                             </div>
                         </div>
@@ -137,6 +142,8 @@
         </div>
     </section>
 
+    </main>
+
     <!-- ============ FOOTER ============ -->
     <footer>
         <div class="container">
@@ -154,7 +161,7 @@
             </div>
             <div class="footer-bottom">
                 <p>&copy; 2026 OSUCMA. Todos los derechos reservados.</p>
-                <p>Diseñado por <a href="#">Gabriel</a>.</p>
+                <p>Diseñado por Gabriel.</p>
             </div>
         </div>
     </footer>

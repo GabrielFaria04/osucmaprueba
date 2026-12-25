@@ -4,8 +4,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Desfile Rosa 2026 — OSUCMA</title>
-    <meta name="description" content="Desfile Rosa 2026: sábado 3 de octubre en el Centro Provincial de Convenciones de Paraná, a beneficio de Fundación OSUCMA y Mitre Activa. Fecha, lugar y entradas.">
+    <title>Desfile de Mujeres Rosa 2026, tercera edición — OSUCMA</title>
+    <meta name="description" content="Reseña de la tercera edición del Desfile de Mujeres Rosa, realizada el 3 de octubre de 2026 en el Centro Provincial de Convenciones de Paraná.">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -15,32 +15,37 @@
 
     <link rel="icon" type="image/png" href="assets/img/favicon.png">
     <link rel="stylesheet" href="styles.css">
+    <script>document.documentElement.classList.add('js')</script>
 </head>
 
 <body>
+    <a class="skip-link" href="#contenido">Ir al contenido</a>
 
     <!-- ============ NAVBAR ============ -->
-    <nav class="navbar" id="navbar">
+    <nav class="navbar" id="navbar" aria-label="Principal">
         <div class="container nav-container">
             <a href="index.html" class="logo"><img src="assets/img/logo-icon.png" alt="OSUCMA" class="logo-img"></a>
 
-            <div class="menu-toggle" id="menuToggle" aria-label="Abrir menú">
+            <button type="button" class="menu-toggle" id="menuToggle" aria-label="Abrir menú"
+                aria-expanded="false" aria-controls="navMenu">
                 <span class="bar"></span>
                 <span class="bar"></span>
                 <span class="bar"></span>
-            </div>
+            </button>
 
             <ul class="nav-menu" id="navMenu">
                 <li><a href="index.html" class="nav-link">Inicio</a></li>
                 <li><a href="quienes-somos.html" class="nav-link">Quiénes Somos</a></li>
                 <li><a href="multimedia.html" class="nav-link">Multimedia</a></li>
                 <li><a href="mision.html" class="nav-link">Misión</a></li>
-                <li><a href="desfile-rosa-2026.html" class="nav-link active">Desfile Rosa 2026</a></li>
+                <li><a href="desfile-rosa-2026.html" class="nav-link active" aria-current="page">Desfile Rosa 2026</a></li>
                 <li><a href="contacto.html" class="nav-link">Contacto</a></li>
                 <li><a href="donar.html" class="nav-link nav-donate">Donar</a></li>
             </ul>
         </div>
     </nav>
+
+    <main id="contenido" tabindex="-1">
 
     <!-- ============ PAGE HERO ============ -->
     <header class="page-hero ph-desfile">
@@ -48,62 +53,58 @@
         <div class="hero-blob b2"></div>
         <img class="desfile-tree-mark" src="assets/img/desfile-tree.png" alt="" aria-hidden="true">
         <div class="container">
-            <p class="eyebrow">Desfile de Mujeres Rosa · Organiza Rawson Imágenes</p>
-            <h1>Desfile Rosa 2026</h1>
-            <p>Una noche que reúne salud, comunidad y compromiso: un desfile solidario para impulsar la detección
-                temprana del cáncer de mama, a beneficio de Fundación OSUCMA y Organización Solidaria Mitre Activa.
-            </p>
+            <p class="eyebrow">Tercera edición</p>
+            <h1>Desfile de Mujeres Rosa 2026</h1>
+            <p>Un desfile solidario para promover la detección temprana del cáncer de mama, a beneficio de Fundación
+                OSUCMA y Organización Solidaria Mitre Activa.</p>
         </div>
     </header>
 
-    <!-- ============ DETALLES DEL EVENTO ============ -->
+    <!-- ============ RESEÑA DEL EVENTO ============ -->
     <section class="pad">
         <div class="container">
             <div class="section-head reveal">
-                <p class="eyebrow">Detalles</p>
-                <h2>Todo lo que necesitás saber</h2>
+                <h2>Así fue la tercera edición</h2>
             </div>
 
             <div class="event-details-grid">
                 <div class="event-detail-card reveal reveal-delay-1">
                     <div class="ic"><i class="fas fa-calendar-days"></i></div>
-                    <h4>Fecha y hora</h4>
-                    <p>Sábado 3 de octubre de 2026 · 17:30 hs</p>
+                    <h3>Cuándo</h3>
+                    <p>Sábado 3 de octubre de 2026</p>
                 </div>
                 <div class="event-detail-card reveal reveal-delay-2">
                     <div class="ic"><i class="fas fa-location-dot"></i></div>
-                    <h4>Lugar</h4>
-                    <p>Centro Provincial de Convenciones<br>San Martín 15, Paraná</p>
+                    <h3>Dónde</h3>
+                    <p>Centro Provincial de Convenciones, Paraná</p>
                 </div>
                 <div class="event-detail-card reveal reveal-delay-3">
-                    <div class="ic"><i class="fas fa-ticket"></i></div>
-                    <h4>Entradas</h4>
-                    <p>Precio a confirmar</p>
-                    <span class="placeholder-note"><i class="fas fa-pen"></i> Completar precio y puntos de venta</span>
+                    <div class="ic"><i class="fas fa-users"></i></div>
+                    <h3>Asistentes</h3>
+                    <p>830, según el registro interno de la organización</p>
                 </div>
             </div>
 
             <div class="section-head reveal">
-                <p class="eyebrow">Sobre el evento</p>
-                <h2>Una noche por la prevención</h2>
-                <p>El Desfile de Mujeres Rosa es un evento de concientización sobre la detección temprana del cáncer
-                    de mama, organizado por Rawson Imágenes SRL, a beneficio de Fundación OSUCMA y de la
-                    Organización Solidaria Mitre Activa. Se espera la participación de alrededor de 700 personas en
-                    una noche que combina salud, comunidad y compromiso.</p>
+                <h2>Una comunidad en la pasarela</h2>
+                <p>Además del público, aproximadamente 200 personas participaron en la organización, como modelos, y en
+                    maquillaje, peinado y backstage.</p>
+                <p>El desfile fue organizado por Rawson Imágenes SRL para concientizar sobre la detección temprana del
+                    cáncer de mama.</p>
+                <p>Esta iniciativa contribuyó al nacimiento y al crecimiento de OSUCMA, que es una fundación
+                    independiente y autónoma.</p>
             </div>
 
             <div class="event-ticket-box reveal">
-                <h3>¿Querés estar presente?</h3>
-                <p>Reservá tu lugar en el Desfile Rosa 2026 y sé parte de esta celebración por la prevención.</p>
-                <!-- Reemplazar por el link real de venta de entradas -->
-                <a href="#" class="btn btn-gold btn-lg"><i class="fas fa-ticket"></i> Comprar entradas</a>
-                <div>
-                    <span class="placeholder-note" style="margin-top:1.4rem;"><i class="fas fa-pen"></i> Reemplazar
-                        por el link real de venta de entradas</span>
-                </div>
+                <h2>Seguí las actividades de OSUCMA</h2>
+                <p>Compartimos novedades de la fundación en Instagram.</p>
+                <a href="https://www.instagram.com/osucma/" target="_blank" rel="noopener"
+                    class="btn btn-gold btn-lg"><i class="fab fa-instagram"></i> Ver Instagram</a>
             </div>
         </div>
     </section>
+
+    </main>
 
     <!-- ============ FOOTER ============ -->
     <footer>
@@ -122,7 +123,7 @@
             </div>
             <div class="footer-bottom">
                 <p>&copy; 2026 OSUCMA. Todos los derechos reservados.</p>
-                <p>Diseñado por <a href="#">Gabriel</a>.</p>
+                <p>Diseñado por Gabriel.</p>
             </div>
         </div>
     </footer>

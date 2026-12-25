@@ -16,32 +16,37 @@
 
     <link rel="icon" type="image/png" href="assets/img/favicon.png">
     <link rel="stylesheet" href="styles.css">
+    <script>document.documentElement.classList.add('js')</script>
 </head>
 
 <body>
+    <a class="skip-link" href="#contenido">Ir al contenido</a>
 
     <!-- ============ NAVBAR ============ -->
-    <nav class="navbar" id="navbar">
+    <nav class="navbar" id="navbar" aria-label="Principal">
         <div class="container nav-container">
             <a href="index.html" class="logo"><img src="assets/img/logo-icon.png" alt="OSUCMA" class="logo-img"></a>
 
-            <div class="menu-toggle" id="menuToggle" aria-label="Abrir menú">
+            <button type="button" class="menu-toggle" id="menuToggle" aria-label="Abrir menú"
+                aria-expanded="false" aria-controls="navMenu">
                 <span class="bar"></span>
                 <span class="bar"></span>
                 <span class="bar"></span>
-            </div>
+            </button>
 
             <ul class="nav-menu" id="navMenu">
                 <li><a href="index.html" class="nav-link">Inicio</a></li>
                 <li><a href="quienes-somos.html" class="nav-link">Quiénes Somos</a></li>
                 <li><a href="multimedia.html" class="nav-link">Multimedia</a></li>
-                <li><a href="mision.html" class="nav-link active">Misión</a></li>
+                <li><a href="mision.html" class="nav-link active" aria-current="page">Misión</a></li>
                 <li><a href="desfile-rosa-2026.html" class="nav-link">Desfile Rosa 2026</a></li>
                 <li><a href="contacto.html" class="nav-link">Contacto</a></li>
                 <li><a href="donar.html" class="nav-link nav-donate">Donar</a></li>
             </ul>
         </div>
     </nav>
+
+    <main id="contenido" tabindex="-1">
 
     <!-- ============ PAGE HERO ============ -->
     <header class="page-hero ph-comunidad1">
@@ -61,19 +66,19 @@
             <div class="cards-grid">
                 <div class="card reveal reveal-delay-1">
                     <div class="icon-box"><i class="fas fa-bullhorn"></i></div>
-                    <h3>Concientizar</h3>
+                    <h2>Concientizar</h2>
                     <p>Difundimos información vital sobre prevención y detección temprana del cáncer de mama en
                         nuestra comunidad.</p>
                 </div>
                 <div class="card reveal reveal-delay-2">
                     <div class="icon-box"><i class="fas fa-heart"></i></div>
-                    <h3>Acompañar</h3>
+                    <h2>Acompañar</h2>
                     <p>Ofrecemos un espacio de contención emocional y psicológica para pacientes y sus familias
                         durante todo el proceso.</p>
                 </div>
                 <div class="card reveal reveal-delay-3">
                     <div class="icon-box"><i class="fas fa-hand-holding-medical"></i></div>
-                    <h3>Apoyar</h3>
+                    <h2>Apoyar</h2>
                     <p>Facilitamos el acceso a recursos médicos y orientación para que nadie transite este proceso en
                         soledad.</p>
                 </div>
@@ -93,6 +98,8 @@
         </div>
     </section>
 
+    </main>
+
     <!-- ============ FOOTER ============ -->
     <footer>
         <div class="container">
@@ -110,7 +117,7 @@
             </div>
             <div class="footer-bottom">
                 <p>&copy; 2026 OSUCMA. Todos los derechos reservados.</p>
-                <p>Diseñado por <a href="#">Gabriel</a>.</p>
+                <p>Diseñado por Gabriel.</p>
             </div>
         </div>
     </footer>

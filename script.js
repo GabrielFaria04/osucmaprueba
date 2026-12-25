@@ -12,18 +12,24 @@ document.addEventListener('DOMContentLoaded', () => {
     const menuToggle = document.getElementById('menuToggle');
     const navMenu = document.getElementById('navMenu');
 
-    menuToggle.addEventListener('click', () => {
-        const isOpen = navMenu.classList.toggle('active');
-        menuToggle.classList.toggle('active', isOpen);
-        document.body.classList.toggle('menu-open', isOpen);
-    });
+    const setMenu = (open) => {
+        navMenu.classList.toggle('active', open);
+        menuToggle.classList.toggle('active', open);
+        document.body.classList.toggle('menu-open', open);
+        menuToggle.setAttribute('aria-expanded', String(open));
+        menuToggle.setAttribute('aria-label', open ? 'Cerrar menú' : 'Abrir menú');
+    };
 
-    navMenu.querySelectorAll('.nav-link').forEach(link => {
-        link.addEventListener('click', () => {
-            navMenu.classList.remove('active');
-            menuToggle.classList.remove('active');
-            document.body.classList.remove('menu-open');
-        });
+    menuToggle.addEventListener('click', () => setMenu(!navMenu.classList.contains('active')));
+    navMenu.querySelectorAll('.nav-link').forEach(link => link.addEventListener('click', () => setMenu(false)));
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && navMenu.classList.contains('active')) {
+            setMenu(false);
+            menuToggle.focus();
+        }
+    });
+    document.addEventListener('click', (e) => {
+        if (navMenu.classList.contains('active') && !navbar.contains(e.target)) setMenu(false);
     });
 
     /* ---------- Scroll reveal ---------- */
@@ -51,6 +57,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
         slides.forEach((_, i) => {
             const dot = document.createElement('button');
+            dot.type = 'button';
             if (i === 0) dot.classList.add('active');
             dot.setAttribute('aria-label', `Ir a la persona ${i + 1}`);
             dot.addEventListener('click', () => goTo(i));
@@ -60,7 +67,11 @@ document.addEventListener('DOMContentLoaded', () => {
 
         function render() {
             track.style.transform = `translateX(-${index * 100}%)`;
-            dots.forEach((d, i) => d.classList.toggle('active', i === index));
+            dots.forEach((d, i) => {
+                d.classList.toggle('active', i === index);
+                d.setAttribute('aria-current', String(i === index));
+            });
+            slides.forEach((s, i) => s.setAttribute('aria-hidden', String(i !== index)));
         }
 
         function goTo(i) {
@@ -69,8 +80,19 @@ document.addEventListener('DOMContentLoaded', () => {
             restartAuto();
         }
 
+        // El avance automático se detiene si la persona está leyendo o usando
+        // el carrusel, o si pidió menos movimiento en su dispositivo.
+        const carousel = track.closest('.carousel');
+        const lessMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        const stopAuto = () => clearInterval(autoTimer);
+        carousel.addEventListener('mouseenter', stopAuto);
+        carousel.addEventListener('focusin', stopAuto);
+        carousel.addEventListener('mouseleave', () => restartAuto());
+        carousel.addEventListener('focusout', () => restartAuto());
+
         function restartAuto() {
-            clearInterval(autoTimer);
+            stopAuto();
+            if (lessMotion || carousel.matches(':hover') || carousel.contains(document.activeElement)) return;
             autoTimer = setInterval(() => goTo(index + 1), 6000);
         }
 
@@ -113,25 +135,39 @@ document.addEventListener('DOMContentLoaded', () => {
     const lightboxClose = document.getElementById('lightboxClose');
 
     if (lightbox && lightboxContent && lightboxClose) {
+        let lastItem = null;
         document.querySelectorAll('.gallery-item').forEach(item => {
             item.addEventListener('click', () => {
+                lastItem = item;
                 const type = item.dataset.type;
                 const src = item.dataset.src;
                 lightboxContent.innerHTML = type === 'video'
                     ? `<video src="${src}" controls autoplay playsinline></video>`
                     : `<img src="${src}" alt="">`;
+                const thumb = item.querySelector('img');
+                if (thumb) lightboxContent.querySelector('img').alt = thumb.alt;
                 lightbox.classList.add('active');
+                lightboxClose.focus();
             });
         });
 
         const closeLightbox = () => {
+            if (!lightbox.classList.contains('active')) return;
             lightbox.classList.remove('active');
             lightboxContent.innerHTML = '';
+            if (lastItem) lastItem.focus();
         };
 
         lightboxClose.addEventListener('click', closeLightbox);
         lightbox.addEventListener('click', (e) => { if (e.target === lightbox) closeLightbox(); });
-        document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeLightbox(); });
+        document.addEventListener('keydown', (e) => {
+            if (!lightbox.classList.contains('active')) return;
+            if (e.key === 'Escape') closeLightbox();
+            if (e.key === 'Tab' && !lightboxContent.querySelector('video')) {
+                e.preventDefault();
+                lightboxClose.focus();
+            }
+        });
     }
 
     /* ---------- Gallery inline video preview autoplay on hover/viewport ---------- */
@@ -163,42 +199,61 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     /* ---------- Contact form ---------- */
-    // Para activar el envío real: crea una cuenta gratis en https://formspree.io,
-    // creá un formulario y reemplazá TU_ID_DE_FORMSPREE por el ID que te den.
-    const FORMSPREE_ENDPOINT = 'https://formspree.io/f/TU_ID_DE_FORMSPREE';
+    // Sin servicio de envío configurado, el formulario abre WhatsApp con el
+    // mensaje ya escrito. Para recibirlo por email: crear un formulario en
+    // https://formspree.io y pegar acá su dirección (https://formspree.io/f/...).
+    const FORM_ENDPOINT = '';
+    const WHATSAPP = '5493434057010';
 
     const contactForm = document.getElementById('contactForm');
     const formStatus = document.getElementById('form-status');
 
     if (contactForm) {
+        const submitBtn = document.getElementById('contactSubmit');
+        const submitLabel = submitBtn.querySelector('span');
+
+        if (!FORM_ENDPOINT) {
+            const emailGroup = document.getElementById('emailGroup');
+            emailGroup.hidden = true;
+            emailGroup.querySelector('input').required = false;
+            emailGroup.parentElement.classList.add('single');
+            submitBtn.querySelector('i').className = 'fab fa-whatsapp';
+            submitLabel.textContent = 'Continuar por WhatsApp';
+        }
+
         contactForm.addEventListener('submit', async (e) => {
             e.preventDefault();
-            const submitBtn = contactForm.querySelector('button[type="submit"]');
-            const originalText = submitBtn.innerHTML;
-            submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Enviando...';
-            submitBtn.disabled = true;
-            formStatus.textContent = '';
+            const data = new FormData(contactForm);
+            if (data.get('_gotcha')) return; // campo trampa: solo lo completan los bots
             formStatus.className = '';
 
+            if (!FORM_ENDPOINT) {
+                const text = `Hola, soy ${data.get('name').trim()}. ${data.get('message').trim()}`;
+                const url = `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(text)}`;
+                formStatus.innerHTML = `Se abrió WhatsApp con tu mensaje listo para enviar. Si no se abrió, <a href="${url}" target="_blank" rel="noopener">tocá acá</a>.`;
+                window.open(url, '_blank', 'noopener');
+                return;
+            }
+
+            const originalText = submitLabel.textContent;
+            submitLabel.textContent = 'Enviando...';
+            submitBtn.disabled = true;
+            formStatus.textContent = '';
             try {
-                const res = await fetch(FORMSPREE_ENDPOINT, {
+                const res = await fetch(FORM_ENDPOINT, {
                     method: 'POST',
                     headers: { 'Accept': 'application/json' },
-                    body: new FormData(contactForm)
+                    body: data
                 });
-
-                if (res.ok) {
-                    formStatus.textContent = '¡Gracias! Tu mensaje fue enviado correctamente.';
-                    formStatus.classList.add('ok');
-                    contactForm.reset();
-                } else {
-                    throw new Error('submit failed');
-                }
+                if (!res.ok) throw new Error('submit failed');
+                formStatus.textContent = 'Gracias. Recibimos tu mensaje.';
+                formStatus.classList.add('ok');
+                contactForm.reset();
             } catch {
-                formStatus.innerHTML = `No pudimos enviar el formulario. Escribinos directo a <a href="mailto:info@rawsonimagenes.com.ar">info@rawsonimagenes.com.ar</a>.`;
+                formStatus.innerHTML = `No pudimos enviar el mensaje. Escribinos por <a href="https://wa.me/${WHATSAPP}" target="_blank" rel="noopener">WhatsApp</a>.`;
                 formStatus.classList.add('err');
             } finally {
-                submitBtn.innerHTML = originalText;
+                submitLabel.textContent = originalText;
                 submitBtn.disabled = false;
             }
         });
