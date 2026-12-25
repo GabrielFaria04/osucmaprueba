@@ -1,172 +1,132 @@
 <!DOCTYPE html>
-<html lang="es">
-
+<html lang="es-AR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Quiénes Somos — OSUCMA</title>
-    <meta name="description"
-        content="Conocé a las fundadoras y profesionales de OSUCMA, la fundación que promueve la prevención y detección temprana del cáncer de mama en Paraná.">
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,500&family=Inter:wght@400;500;600;700;800&display=swap"
-        rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-
-    <link rel="icon" type="image/png" href="assets/img/favicon.png">
-    <link rel="stylesheet" href="styles.css">
-    <script>document.documentElement.classList.add('js')</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Quiénes somos: Fundación OSUCMA, Paraná, Entre Ríos</title>
+<meta name="description" content="Fundación sin fines de lucro de Paraná, Entre Ríos. Conocé el origen, la misión, las autoridades y las disciplinas de OSUCMA.">
+<link rel="icon" href="img/favicon.png">
+<link rel="canonical" href="https://osucma.com.ar/quienes-somos.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_AR">
+<meta property="og:site_name" content="Fundación OSUCMA">
+<meta property="og:title" content="Quiénes somos: Fundación OSUCMA, Paraná, Entre Ríos">
+<meta property="og:description" content="Fundación sin fines de lucro de Paraná, Entre Ríos. Conocé el origen, la misión, las autoridades y las disciplinas de OSUCMA.">
+<meta property="og:url" content="https://osucma.com.ar/quienes-somos.html">
+<meta property="og:image" content="https://osucma.com.ar/img/compartir.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="base.css">
+<style>
+.cabecera{padding-block:clamp(44px,6vw,84px);background:var(--claro)}
+.cabecera h1{max-width:19ch;font-size:clamp(2.2rem,4.2vw,3.4rem)}
+.cabecera p{max-width:54ch;margin-top:20px;font-size:1.18rem;line-height:1.55}
+.dos{display:grid;grid-template-columns:1fr 1.7fr;gap:24px clamp(32px,6vw,96px);align-items:start}
+.dos:not(.franja)+.dos:not(.franja){padding-top:0}
+.dos>div>*+*{margin-top:16px}
+.dos h3{font-size:1.25rem}
+.lista>li{padding:18px 0;border-top:1px solid var(--linea)}
+.lista>li:first-child{padding-top:0;border:0}
+.lista b{display:block;font-weight:600;font-size:1.12rem}
+.lista span{color:var(--suave)}
+.franja{background:var(--claro)}
+@media(max-width:820px){.dos{grid-template-columns:1fr}}
+.disc{display:grid;grid-template-columns:1fr 1.7fr;gap:28px clamp(32px,6vw,96px);padding-top:0}
+.disc .cab p{margin-top:12px;max-width:34ch}
+.disc li+li a{border-top:1px solid var(--linea)}
+.disc li a{display:grid;grid-template-columns:1fr 1fr 20px;gap:4px 24px;align-items:center;padding:20px 0;text-decoration:none}
+.disc li:first-child a{padding-top:4px}
+.disc li h3{font-size:1.3rem;transition:color .2s}
+.disc li a:hover h3{color:var(--vivo)}
+.disc li p{font-weight:600;line-height:1.4}
+.disc li p span{display:block;font-size:1rem;font-weight:400;color:var(--suave)}
+.disc li svg{width:20px;height:20px;fill:none;stroke:var(--vivo);stroke-width:2;stroke-linecap:round;stroke-linejoin:round;transition:transform .2s}
+.disc li a:hover svg{transform:translateX(4px)}
+@media(max-width:900px){.disc{grid-template-columns:1fr}}@media(max-width:560px){.disc li a{grid-template-columns:1fr 20px}.disc li p{grid-row:2}.disc li svg{grid-row:1/3;grid-column:2}}
+.origen{display:grid;grid-template-columns:1fr 1.15fr;gap:clamp(32px,5vw,80px);align-items:center}
+.origen h2{margin-bottom:18px}.origen p+p{margin-top:14px}
+.origen img{width:min(100%,380px);margin-inline:auto}
+.cita blockquote{font-size:clamp(1.4rem,2.3vw,1.95rem);font-weight:500;line-height:1.36;letter-spacing:-.012em}
+.cargos{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin:36px 0 0}
+.cargos div{padding-top:16px;border-top:2px solid var(--hondo)}
+.cargos dt{color:var(--suave)}.cargos dd{margin:2px 0 0;font-size:1.3rem;font-weight:600;line-height:1.3}
+.disc{padding-top:var(--aire)}
+@media(max-width:820px){.origen{grid-template-columns:1fr}.cargos{grid-template-columns:1fr;gap:20px}}
+</style>
 </head>
-
 <body>
-    <a class="skip-link" href="#contenido">Ir al contenido</a>
+<a class="saltar" href="#contenido">Ir al contenido</a>
+<header class="cabeza">
+  <a class="marca" href="index.html"><img src="img/logo.png" alt="" width="453" height="416"><span><small>Fundación</small>OSUCMA</span></a>
+  <button class="abrir" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+  <nav class="menu" id="menu" aria-label="Principal"><ul><li><a href="index.html">Inicio</a></li><li><a href="quienes-somos.html" aria-current="page">Quiénes somos</a></li><li><a href="acompanamiento.html">Acompañamiento</a></li><li><a href="comunidad.html">Comunidad</a></li><li><a href="colaborar.html">Colaborar</a></li><li><a href="contacto.html">Contacto</a></li><li><a class="donar" href="donar.html">Donar</a></li></ul></nav>
+</header>
+<main id="contenido" tabindex="-1" style="outline:0">
 
-    <!-- ============ NAVBAR ============ -->
-    <nav class="navbar" id="navbar" aria-label="Principal">
-        <div class="container nav-container">
-            <a href="index.html" class="logo"><img src="assets/img/logo-icon.png" alt="OSUCMA" class="logo-img"></a>
+<section class="tramo cabecera"><h1>Una fundación independiente, nacida en Paraná</h1><p>OSUCMA es la Organización Solidaria Unidas por el Cáncer de Mama. Somos una fundación sin fines de lucro, legalmente constituida, de Paraná, Entre Ríos.</p></section>
 
-            <button type="button" class="menu-toggle" id="menuToggle" aria-label="Abrir menú"
-                aria-expanded="false" aria-controls="navMenu">
-                <span class="bar"></span>
-                <span class="bar"></span>
-                <span class="bar"></span>
-            </button>
+<section class="tramo origen">
+  <div><h2>Nuestro origen</h2>
+    <p>El Desfile de Mujeres Rosa, una iniciativa para concientizar sobre la detección temprana del cáncer de mama, contribuyó al nacimiento y al crecimiento de OSUCMA.</p>
+    <p>Desde 2026 somos una fundación legalmente constituida, con autoridades y estatuto propios.</p></div>
+  <img src="img/arbol.webp" alt="Ilustración del Desfile de Mujeres Rosa: un árbol con mariposas rosas en lugar de hojas" width="560" height="575">
+</section>
 
-            <ul class="nav-menu" id="navMenu">
-                <li><a href="index.html" class="nav-link">Inicio</a></li>
-                <li><a href="quienes-somos.html" class="nav-link active" aria-current="page">Quiénes Somos</a></li>
-                <li><a href="multimedia.html" class="nav-link">Multimedia</a></li>
-                <li><a href="mision.html" class="nav-link">Misión</a></li>
-                <li><a href="desfile-rosa-2026.html" class="nav-link">Desfile Rosa 2026</a></li>
-                <li><a href="contacto.html" class="nav-link">Contacto</a></li>
-                <li><a href="donar.html" class="nav-link nav-donate">Donar</a></li>
-            </ul>
-        </div>
-    </nav>
+<section class="tramo dos franja cita">
+  <h2>Nuestra misión</h2>
+  <div><blockquote>Acompañar a personas que atraviesan cáncer de mama, brindando contención emocional, información confiable y espacios de encuentro que fortalezcan su bienestar integral.</blockquote></div>
+</section>
 
-    <main id="contenido" tabindex="-1">
+<section class="tramo dos">
+  <h2>En qué trabajamos</h2>
+  <ul class="lista">
+    <li><b>Concientización y detección temprana</b><span>Educación y promoción de la detección temprana del cáncer de mama.</span></li>
+    <li><b>Acompañamiento</b><span>Interdisciplinario, gratuito y continuo, para mujeres que transitan o han transitado la enfermedad.</span></li>
+  </ul>
+</section>
 
-    <!-- ============ PAGE HERO ============ -->
-    <header class="page-hero ph-equipo">
-        <div class="hero-blob b1"></div>
-        <div class="hero-blob b2"></div>
-        <div class="container">
-            <p class="eyebrow">Quiénes somos</p>
-            <h1>Una fundación nacida del compromiso y la esperanza</h1>
-            <p>Pacientes, voluntarias y profesionales de la salud, unidas por una misma causa.</p>
-        </div>
-    </header>
+<section class="tramo" style="padding-top:0">
+  <h2>Consejo de Administración</h2>
+  <dl class="cargos"><div><dt>Presidenta</dt><dd>Valeria López</dd></div><div><dt>Secretaria</dt><dd>Martina Candela Schaab</dd></div><div><dt>Tesorero</dt><dd>Gabriel Andrés Faria</dd></div></dl>
+</section>
 
-    <!-- ============ ABOUT ============ -->
-    <section class="pad about">
-        <div class="container">
-            <div class="about-grid">
-                <div class="about-text reveal">
-                    <p><strong>OSUCMA</strong> (Organización Solidaria Unidas por el Cáncer de Mama) brinda apoyo
-                        integral a las mujeres y familias afectadas por esta enfermedad.</p>
-                    <p>Creemos en la importancia de la detección temprana, el acompañamiento emocional y el acceso a
-                        información veraz. Nuestra comunidad está formada por pacientes, voluntarias y profesionales
-                        unidos por una misma causa.</p>
-                    <p>La detección temprana no cura el cáncer de mama, pero aumenta significativamente las
-                        probabilidades de un tratamiento exitoso. Por eso trabajamos todos los días para acercar esa
-                        información a más personas.</p>
-                    <div class="about-signature">"Nadie debería transitar esto sin una mano que la sostenga."</div>
-                </div>
+<section class="tramo disc franja">
+  <div class="cab"><h2>Disciplinas</h2><p class="suave">Cada área tiene una profesional a cargo. Todas trabajan ad honorem.</p></div>
+  <ul><li><a href="acompanamiento.html#psicologia"><h3>Psicología</h3><p>Delfina Emeri<span>Licenciada en Psicología</span></p><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></a></li><li><a href="acompanamiento.html#coaching"><h3>Coaching ontológico</h3><p>Valeria López<span>Coach ontológica profesional</span></p><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></a></li><li><a href="acompanamiento.html#nutricion"><h3>Nutrición</h3><p>Florencia Pecorari<span>Licenciada en Nutrición</span></p><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></a></li><li><a href="acompanamiento.html#oncoestetica"><h3>Oncoestética</h3><p>Lorena Poyanar<span>Oncoestética y autoimagen</span></p><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></a></li></ul>
+</section>
 
-                <div class="carousel reveal reveal-delay-1" role="group" aria-label="Equipo de OSUCMA">
-                    <div class="carousel-viewport">
-                        <div class="carousel-track" id="foundersTrack">
-                            <div class="carousel-slide">
-                                <div class="founder-photo"><img src="assets/img/vale.jpg" alt="Valeria López"
-                                        loading="lazy"></div>
-                                <h2>Valeria López</h2>
-                                <p>Fundadora · Coordinadora RAWSON IMÁGENES · Coach Ontológico Profesional</p>
-                            </div>
-                            <div class="carousel-slide">
-                                <div class="founder-photo"><img src="assets/img/marti.jpg" alt="Martina Schaab"
-                                        loading="lazy"></div>
-                                <h2>Martina Schaab</h2>
-                                <p>Técnica Radióloga de RAWSON IMÁGENES</p>
-                            </div>
-                            <div class="carousel-slide">
-                                <div class="founder-photo"><img src="assets/img/flor.jpg" alt="Florencia Pecorari"
-                                        loading="lazy"></div>
-                                <h2>Florencia Pecorari</h2>
-                                <p>Lic. en Nutrición</p>
-                            </div>
-                            <div class="carousel-slide">
-                                <div class="founder-photo"><img src="assets/img/lore.jpg" alt="Lorena Poyanar"
-                                        loading="lazy"></div>
-                                <h2>Lorena Poyanar</h2>
-                                <p>Oncoestética y Autoimagen</p>
-                            </div>
-                            <div class="carousel-slide">
-                                <div class="founder-photo"><img src="assets/img/delfi.jpg" alt="Delfina Emeri"
-                                        loading="lazy"></div>
-                                <h2>Delfina Emeri</h2>
-                                <p>Lic. en Psicología</p>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="carousel-controls">
-                        <button class="carousel-btn" id="prevBtn" aria-label="Anterior"><i
-                                class="fas fa-chevron-left"></i></button>
-                        <div class="carousel-dots" id="carouselDots"></div>
-                        <button class="carousel-btn" id="nextBtn" aria-label="Siguiente"><i
-                                class="fas fa-chevron-right"></i></button>
-                    </div>
-                </div>
-            </div>
-        </div>
+<section class="tramo dos">
+  <h2>Institución madrina</h2>
+  <div><p>Rawson Imágenes acompaña a OSUCMA como institución madrina y facilita sus instalaciones cuando están disponibles.</p>
+  <p>OSUCMA es una organización independiente y autónoma. Tiene su propio Consejo de Administración y toma sus propias decisiones.</p></div>
+</section>
+
+<section class="tramo dos" id="transparencia">
+  <h2>Transparencia institucional</h2>
+  <div><ul class="lista">
+    <li><b>Sin fines de lucro</b><span>El patrimonio de la fundación se destina únicamente a cumplir sus fines. No se distribuyen ganancias.</span></li>
+    <li><b>Cargos honorarios</b><span>Quienes integran el Consejo de Administración no cobran por su función.</span></li>
+    <li><b>Trabajo ad honorem</b><span>Los profesionales que acompañan a las mujeres donan su trabajo.</span></li>
+    <li><b>Gastos de funcionamiento</b><span>La fundación afronta gastos administrativos, como los servicios bancarios, los balances y los honorarios del contador.</span></li>
+  </ul></div>
+</section>
+</main>
+<footer class="pie oscuro">
+  <div>
+    <section>
+      <a class="marca" href="index.html"><img src="img/logo.png" alt="" width="453" height="416"><span><small>Fundación</small>OSUCMA</span></a>
+      <p>Organización Solidaria Unidas por el Cáncer de Mama. Paraná, Entre Ríos, Argentina.</p>
+      <p style="margin-top:12px">Somos una fundación independiente. Rawson Imágenes nos acompaña como institución madrina.</p>
     </section>
-
-    <!-- ============ EQUIPO EN ACCIÓN ============ -->
-    <section class="pad gallery-section" style="padding-top:0;">
-        <div class="container">
-            <div class="about-grid" style="align-items:center;">
-                <div class="reveal" style="border-radius:22px; overflow:hidden; box-shadow:var(--shadow-md);">
-                    <img src="assets/img/equipo.jpg" alt="Equipo de OSUCMA y RAWSON Imágenes" loading="lazy">
-                </div>
-                <div class="reveal reveal-delay-1">
-                    <p class="eyebrow">Nuestro equipo</p>
-                    <h2 style="font-size:clamp(1.9rem,3.6vw,2.6rem); margin-bottom:1.2rem;">Un equipo, una misma
-                        causa</h2>
-                    <p style="color:var(--ink-700); font-size:1.05rem; margin-bottom:1rem;">Detrás de cada campaña,
-                        charla y encuentro hay un equipo de profesionales y voluntarias comprometidas con acercar
-                        información y contención a quienes lo necesitan.</p>
-                    <a href="multimedia.html" class="btn btn-outline-dark">Ver más fotos y videos</a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    </main>
-
-    <!-- ============ FOOTER ============ -->
-    <footer>
-        <div class="container">
-            <div class="footer-grid">
-                <div class="footer-brand"><img src="assets/img/logo-icon.png" alt="OSUCMA"></div>
-                <ul class="footer-links">
-                    <li><a href="index.html">Inicio</a></li>
-                    <li><a href="quienes-somos.html">Quiénes Somos</a></li>
-                    <li><a href="multimedia.html">Multimedia</a></li>
-                    <li><a href="mision.html">Misión</a></li>
-                    <li><a href="desfile-rosa-2026.html">Desfile Rosa 2026</a></li>
-                    <li><a href="contacto.html">Contacto</a></li>
-                    <li><a href="donar.html">Donar</a></li>
-                </ul>
-            </div>
-            <div class="footer-bottom">
-                <p>&copy; 2026 OSUCMA. Todos los derechos reservados.</p>
-                <p>Diseñado por Gabriel.</p>
-            </div>
-        </div>
-    </footer>
-
-    <script src="script.js"></script>
+    <section><h2>La fundación</h2><ul>
+      <li><a href="quienes-somos.html">Quiénes somos</a></li><li><a href="acompanamiento.html">Acompañamiento</a></li><li><a href="quienes-somos.html#transparencia">Transparencia institucional</a></li><li><a href="donar.html">Donar</a></li><li><a href="https://staff.osucma.com.ar">Acceso para el equipo</a></li></ul></section>
+    <section><h2>Contacto</h2><ul>
+      <li><a href="https://wa.me/5493434057010?text=Hola%2C%20me%20gustar%C3%ADa%20recibir%20informaci%C3%B3n%20sobre%20OSUCMA." target="_blank" rel="noopener">WhatsApp: 343 405-7010</a></li><li><a href="https://www.instagram.com/osucma/" target="_blank" rel="noopener">Instagram: @osucma</a></li><li><a href="contacto.html">Todos los medios de contacto</a></li><li><a href="privacidad.html">Privacidad</a></li></ul></section>
+  </div>
+  <p class="legal">El acompañamiento de OSUCMA y la información de este sitio no reemplazan la consulta con profesionales de la salud.</p>
+</footer>
+<a class="flotante" href="https://wa.me/5493434057010?text=Hola%2C%20me%20gustar%C3%ADa%20recibir%20informaci%C3%B3n%20sobre%20OSUCMA." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg><span>Escribinos</span></a>
+<script src="base.js"></script>
 </body>
-
 </html>
