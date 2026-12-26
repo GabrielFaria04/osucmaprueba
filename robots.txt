@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://osucma.com.ar/sitemap.xml

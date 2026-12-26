@@ -1,153 +1,96 @@
 <!DOCTYPE html>
-<html lang="es">
-
+<html lang="es-AR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contacto — OSUCMA</title>
-    <meta name="description" content="Comunicate con OSUCMA en Paraná, Entre Ríos. Estamos para escucharte.">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contacto: Fundación OSUCMA, Paraná, Entre Ríos</title>
+<meta name="description" content="Escribile a Fundación OSUCMA por WhatsApp, email o Instagram. Paraná, Entre Ríos.">
+<link rel="icon" href="img/favicon.png">
+<link rel="canonical" href="https://osucma.com.ar/contacto.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_AR">
+<meta property="og:site_name" content="Fundación OSUCMA">
+<meta property="og:title" content="Contacto: Fundación OSUCMA, Paraná, Entre Ríos">
+<meta property="og:description" content="Escribile a Fundación OSUCMA por WhatsApp, email o Instagram. Paraná, Entre Ríos.">
+<meta property="og:url" content="https://osucma.com.ar/contacto.html">
+<meta property="og:image" content="https://osucma.com.ar/img/compartir.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="base.css">
+<style>
+.cabecera{padding-block:clamp(44px,6vw,84px);background:var(--claro)}
+.cabecera h1{max-width:19ch;font-size:clamp(2.2rem,4.2vw,3.4rem)}
+.cabecera p{max-width:54ch;margin-top:20px;font-size:1.18rem;line-height:1.55}
+.dos{display:grid;grid-template-columns:1fr 1.7fr;gap:24px clamp(32px,6vw,96px);align-items:start}
+.dos:not(.franja)+.dos:not(.franja){padding-top:0}
+.dos>div>*+*{margin-top:16px}
+.dos h3{font-size:1.25rem}
+.lista>li{padding:18px 0;border-top:1px solid var(--linea)}
+.lista>li:first-child{padding-top:0;border:0}
+.lista b{display:block;font-weight:600;font-size:1.12rem}
+.lista span{color:var(--suave)}
+.franja{background:var(--claro)}
+@media(max-width:820px){.dos{grid-template-columns:1fr}}
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,500&family=Inter:wght@400;500;600;700;800&display=swap"
-        rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-
-    <link rel="icon" type="image/png" href="assets/img/favicon.png">
-    <link rel="stylesheet" href="styles.css">
-    <script>document.documentElement.classList.add('js')</script>
+.vias{display:grid;grid-template-columns:1fr 1.15fr;gap:clamp(32px,6vw,96px);align-items:start}
+.vias h2{margin-bottom:24px}
+.vias .lista a{font-weight:600}
+form{padding:clamp(24px,3vw,40px);border:1px solid var(--linea);border-radius:var(--r) clamp(60px,6vw,84px) var(--r) var(--r)}
+label{display:block;margin-bottom:6px;font-weight:600}
+input,textarea{width:100%;margin-bottom:20px;padding:13px 15px;border:1.5px solid #7d9096;border-radius:var(--r);background:#fff;color:inherit;font:inherit}
+textarea{min-height:150px;resize:vertical}
+input:focus-visible,textarea:focus-visible{outline-offset:1px}
+form p{font-size:1rem;color:var(--suave)}
+form .boton{margin-top:20px}
+.trampa{position:absolute;left:-9999px}
+#estado{margin-top:16px;color:var(--tinta)}#estado:empty{display:none}
+@media(max-width:820px){.vias{grid-template-columns:1fr}}
+</style>
 </head>
-
 <body>
-    <a class="skip-link" href="#contenido">Ir al contenido</a>
+<a class="saltar" href="#contenido">Ir al contenido</a>
+<header class="cabeza">
+  <a class="marca" href="index.html"><img src="img/logo.png" alt="" width="453" height="416"><span><small>Fundación</small>OSUCMA</span></a>
+  <button class="abrir" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+  <nav class="menu" id="menu" aria-label="Principal"><ul><li><a href="index.html">Inicio</a></li><li><a href="quienes-somos.html">Quiénes somos</a></li><li><a href="acompanamiento.html">Acompañamiento</a></li><li><a href="comunidad.html">Comunidad</a></li><li><a href="colaborar.html">Colaborar</a></li><li><a href="contacto.html" aria-current="page">Contacto</a></li><li><a class="donar" href="donar.html">Donar</a></li></ul></nav>
+</header>
+<main id="contenido" tabindex="-1" style="outline:0">
 
-    <!-- ============ NAVBAR ============ -->
-    <nav class="navbar" id="navbar" aria-label="Principal">
-        <div class="container nav-container">
-            <a href="index.html" class="logo"><img src="assets/img/logo-icon.png" alt="OSUCMA" class="logo-img"></a>
+<section class="tramo cabecera"><h1>Estamos para escucharte</h1><p>Si necesitás acompañamiento, querés hacer una consulta o te interesa colaborar, escribinos.</p></section>
 
-            <button type="button" class="menu-toggle" id="menuToggle" aria-label="Abrir menú"
-                aria-expanded="false" aria-controls="navMenu">
-                <span class="bar"></span>
-                <span class="bar"></span>
-                <span class="bar"></span>
-            </button>
-
-            <ul class="nav-menu" id="navMenu">
-                <li><a href="index.html" class="nav-link">Inicio</a></li>
-                <li><a href="quienes-somos.html" class="nav-link">Quiénes Somos</a></li>
-                <li><a href="multimedia.html" class="nav-link">Multimedia</a></li>
-                <li><a href="mision.html" class="nav-link">Misión</a></li>
-                <li><a href="desfile-rosa-2026.html" class="nav-link">Desfile Rosa 2026</a></li>
-                <li><a href="contacto.html" class="nav-link active" aria-current="page">Contacto</a></li>
-                <li><a href="donar.html" class="nav-link nav-donate">Donar</a></li>
-            </ul>
-        </div>
-    </nav>
-
-    <main id="contenido" tabindex="-1">
-
-    <!-- ============ PAGE HERO ============ -->
-    <header class="page-hero ph-equipo">
-        <div class="hero-blob b1"></div>
-        <div class="hero-blob b2"></div>
-        <div class="container">
-            <p class="eyebrow">Contacto</p>
-            <h1>Estamos para escucharte</h1>
-        </div>
-    </header>
-
-    <!-- ============ CONTACTO ============ -->
-    <section class="pad contact">
-        <div class="container">
-            <div class="contact-grid">
-                <div class="contact-info reveal">
-                    <h2>Datos de contacto</h2>
-                    <div class="contact-row">
-                        <span class="ic"><i class="fas fa-map-marker-alt"></i></span>
-                        Hipólito Yrigoyen 365, Paraná, Entre Ríos, Argentina
-                    </div>
-                    <div class="contact-row">
-                        <span class="ic"><i class="fas fa-phone"></i></span>
-                        <a href="tel:+5493434057010">+54 9 343 405-7010</a>
-                    </div>
-                    <div class="contact-row">
-                        <span class="ic"><i class="fas fa-envelope"></i></span>
-                        <a href="mailto:info@rawsonimagenes.com.ar">info@rawsonimagenes.com.ar</a>
-                    </div>
-
-                    <div class="contact-map">
-                        <iframe
-                            src="https://www.google.com/maps?q=Hipolito+Yrigoyen+365,+Paran%C3%A1,+Entre+R%C3%ADos&output=embed"
-                            loading="lazy" referrerpolicy="no-referrer-when-downgrade"
-                            title="Ubicación de OSUCMA"></iframe>
-                    </div>
-
-                    <div class="social-row">
-                        <a href="https://www.instagram.com/osucma/" target="_blank" rel="noopener"
-                            aria-label="Instagram"><i class="fab fa-instagram"></i></a>
-                        <a href="https://wa.me/5493434057010" target="_blank" rel="noopener" aria-label="WhatsApp"><i
-                                class="fab fa-whatsapp"></i></a>
-                    </div>
-                </div>
-
-                <form class="contact-form reveal reveal-delay-1" id="contactForm">
-                    <h2>Envianos un mensaje</h2>
-                    <div class="form-row">
-                        <div class="form-group">
-                            <label for="name">Tu nombre</label>
-                            <input type="text" id="name" name="name" placeholder="Nombre y apellido" autocomplete="name" required>
-                        </div>
-                        <div class="form-group" id="emailGroup">
-                            <label for="email">Tu email</label>
-                            <input type="email" id="email" name="email" placeholder="vos@email.com" autocomplete="email" required>
-                        </div>
-                    </div>
-                    <div class="form-group">
-                        <label for="message">Mensaje</label>
-                        <textarea id="message" name="message" rows="5" placeholder="Contanos en qué podemos ayudarte"
-                            required></textarea>
-                    </div>
-                    <div class="form-extra" aria-hidden="true">
-                        <label for="website">No completar</label>
-                        <input type="text" id="website" name="_gotcha" tabindex="-1" autocomplete="off">
-                    </div>
-                    <p class="form-privacy">Usamos tus datos solo para responderte. Por favor, no incluyas
-                        diagnósticos ni información médica.</p>
-                    <button type="submit" class="btn btn-primary" id="contactSubmit">
-                        <i class="fas fa-paper-plane"></i> <span>Enviar mensaje</span>
-                    </button>
-                    <p id="form-status" role="status"></p>
-                </form>
-            </div>
-        </div>
+<section class="tramo vias" data-wa>
+  <div><h2>Medios de contacto</h2><ul class="lista">
+    <li><span>WhatsApp</span><br><a class="enlace" href="https://wa.me/5493434057010?text=Hola%2C%20me%20gustar%C3%ADa%20recibir%20informaci%C3%B3n%20sobre%20OSUCMA." target="_blank" rel="noopener">343 405-7010</a></li>
+    <li><span>Email</span><br><a class="enlace" href="mailto:osucma26@gmail.com">osucma26@gmail.com</a></li>
+    <li><span>Instagram</span><br><a class="enlace" href="https://www.instagram.com/osucma/" target="_blank" rel="noopener">@osucma</a></li>
+    <li><span>Dirección</span><br>Hipólito Yrigoyen 365, Paraná, Entre Ríos<br><a class="enlace" href="https://www.google.com/maps/search/?api=1&amp;query=Hipolito+Yrigoyen+365+Parana+Entre+Rios" target="_blank" rel="noopener">Ver en el mapa</a></li>
+  </ul></div>
+  <form id="contacto"><h2>Envianos un mensaje</h2>
+    <label for="nombre">Tu nombre</label><input id="nombre" name="nombre" autocomplete="name" required>
+    <label for="mensaje">Mensaje</label><textarea id="mensaje" name="mensaje" required></textarea>
+    <div class="trampa" aria-hidden="true"><label for="web">No completar</label><input id="web" name="web" tabindex="-1" autocomplete="off"></div>
+    <p>Usamos tus datos solo para responderte. Por favor, no incluyas diagnósticos ni información médica. <a class="enlace" href="privacidad.html">Leer más sobre privacidad</a></p>
+    <button class="boton" type="submit"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>Continuar por WhatsApp</button>
+    <p id="estado" role="status"></p>
+  </form>
+</section>
+</main>
+<footer class="pie oscuro">
+  <div>
+    <section>
+      <a class="marca" href="index.html"><img src="img/logo.png" alt="" width="453" height="416"><span><small>Fundación</small>OSUCMA</span></a>
+      <p>Organización Solidaria Unidas por el Cáncer de Mama. Paraná, Entre Ríos, Argentina.</p>
+      <p style="margin-top:12px">Somos una fundación independiente. Rawson Imágenes nos acompaña como institución madrina.</p>
     </section>
-
-    </main>
-
-    <!-- ============ FOOTER ============ -->
-    <footer>
-        <div class="container">
-            <div class="footer-grid">
-                <div class="footer-brand"><img src="assets/img/logo-icon.png" alt="OSUCMA"></div>
-                <ul class="footer-links">
-                    <li><a href="index.html">Inicio</a></li>
-                    <li><a href="quienes-somos.html">Quiénes Somos</a></li>
-                    <li><a href="multimedia.html">Multimedia</a></li>
-                    <li><a href="mision.html">Misión</a></li>
-                    <li><a href="desfile-rosa-2026.html">Desfile Rosa 2026</a></li>
-                    <li><a href="contacto.html">Contacto</a></li>
-                    <li><a href="donar.html">Donar</a></li>
-                </ul>
-            </div>
-            <div class="footer-bottom">
-                <p>&copy; 2026 OSUCMA. Todos los derechos reservados.</p>
-                <p>Diseñado por Gabriel.</p>
-            </div>
-        </div>
-    </footer>
-
-    <script src="script.js"></script>
+    <section><h2>La fundación</h2><ul>
+      <li><a href="quienes-somos.html">Quiénes somos</a></li><li><a href="acompanamiento.html">Acompañamiento</a></li><li><a href="quienes-somos.html#transparencia">Transparencia institucional</a></li><li><a href="donar.html">Donar</a></li><li><a href="https://staff.osucma.com.ar">Acceso para el equipo</a></li></ul></section>
+    <section><h2>Contacto</h2><ul>
+      <li><a href="https://wa.me/5493434057010?text=Hola%2C%20me%20gustar%C3%ADa%20recibir%20informaci%C3%B3n%20sobre%20OSUCMA." target="_blank" rel="noopener">WhatsApp: 343 405-7010</a></li><li><a href="https://www.instagram.com/osucma/" target="_blank" rel="noopener">Instagram: @osucma</a></li><li><a href="contacto.html">Todos los medios de contacto</a></li><li><a href="privacidad.html">Privacidad</a></li></ul></section>
+  </div>
+  <p class="legal">El acompañamiento de OSUCMA y la información de este sitio no reemplazan la consulta con profesionales de la salud.</p>
+</footer>
+<a class="flotante" href="https://wa.me/5493434057010?text=Hola%2C%20me%20gustar%C3%ADa%20recibir%20informaci%C3%B3n%20sobre%20OSUCMA." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg><span>Escribinos</span></a>
+<script src="base.js"></script>
 </body>
-
 </html>
