@@ -3,12 +3,12 @@
 :root{
   color-scheme:light;
   --hondo:#12414A; --tinta:#1B3038; --suave:#52656C; --vivo:#A62A5F; --vivo2:#86204C;
-  --claro:#F3F6F6; --retrato:#E4E9EA; --linea:#D3DCDE;
+  --fondo:#ECEFF0; --claro:#DFE5E7; --retrato:#E4E9EA; --linea:#C8D2D5;
   --borde:max(20px,calc((100vw - 1200px)/2)); --aire:clamp(56px,7.5vw,104px); --r:10px;
 }
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:100px;-webkit-text-size-adjust:100%}
-body{margin:0;background:#fff;color:var(--tinta);font:400 17.5px/1.62 Figtree,"Segoe UI",sans-serif;overflow-x:clip}
+body{margin:0;background:var(--fondo);color:var(--tinta);font:400 17.5px/1.62 Figtree,"Segoe UI",sans-serif;overflow-x:clip}
 h1,h2,h3,p,figure,blockquote,ul{margin:0}
 h1,h2,h3{font-weight:600;line-height:1.14;letter-spacing:-.02em;text-wrap:balance}
 h1{font-size:clamp(2.6rem,5.2vw,4.4rem);line-height:1.06}
